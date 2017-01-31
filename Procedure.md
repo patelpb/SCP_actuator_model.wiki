@@ -22,10 +22,11 @@ The objective of this research is to study the construction of super-coiled poly
 1. Tighten the clamp on the stand clamp around the base of the motor, ensuring that the shaft of the motor is facing the front.
 2. Tie a knot around a paper clip at both ends of the conductive sewing thread. Both ends should look be identical.
 3. Add a hook onto the shaft of the motor using a rubber spacer. Tighten the rubber spacer onto the motor shaft on one end and onto the hook on the end.
+<img width="369" alt="screen shot 2017-01-31 at 9 03 01 am" src="https://cloud.githubusercontent.com/assets/23350813/22475583/34bcaea6-e794-11e6-94ff-41244bf0327e.png">  
+
 4. Hook one paper clip onto the hook attached to the motor shaft and hook the weight through the other paper clip on the other side of the string
 5. In order to tether the weight against rotation to allow the fiber to twist near/beyond the point of coiling, one must loop a pencil or rod through the paper clip at the bottom of the string to prevent rotation. 
 6. Turn on the motor and allow for the coils to form within the thread. 
 7. In order to “anneal” the actuators, the threads must be heated to 65 degrees Celsius for 90 minutes. This will allow the actuators to set.
 8. After the annealing process, a DC servo motor or a heat gun (hair dryer) may be used to actually test actuation. When heat is applied, the actuator will contract. 
-
 
