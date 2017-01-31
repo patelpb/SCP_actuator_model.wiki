@@ -18,10 +18,15 @@ The objective of this research is to study the construction of super-coiled poly
 
 6. Oven 
 
+7. Nylon Spacer
+
+8. Hooks
+
 #Procedure
 1. Tighten the clamp on the stand clamp around the base of the motor, ensuring that the shaft of the motor is facing the front.
 2. Tie a knot around a paper clip at both ends of the conductive sewing thread. Both ends should look be identical.
-3. Add a hook onto the shaft of the motor using a rubber spacer. Tighten the rubber spacer onto the motor shaft on one end and onto the hook on the end.
+
+3. Add a hook onto the shaft of the motor using a nylon spacer. Tighten the rubber spacer onto the motor shaft on one end and onto the hook on the end.
 <img width="369" alt="screen shot 2017-01-31 at 9 03 01 am" src="https://cloud.githubusercontent.com/assets/23350813/22475583/34bcaea6-e794-11e6-94ff-41244bf0327e.png">  
 
 4. Hook one paper clip onto the hook attached to the motor shaft and hook the weight through the other paper clip on the other side of the string
