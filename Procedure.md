@@ -30,8 +30,7 @@ The objective of this research is to study the construction of super-coiled poly
 <img width="246" alt="screen shot 2017-01-31 at 9 05 55 am" src="https://cloud.githubusercontent.com/assets/23350813/22475669/8d855b5a-e794-11e6-82b8-c8acccb8f5e8.png">  
  
 6. Turn on the motor and allow for the coils to form within the thread. 
-
-/Users/poojapatel/Desktop/Research/Images/Screen Shot 2017-01-31 at 9.07.45 AM.png  
+<img width="246" alt="screen shot 2017-01-31 at 9 05 55 am" src="https://cloud.githubusercontent.com/assets/23350813/22475669/8d855b5a-e794-11e6-82b8-c8acccb8f5e8.png">  
 
 7. In order to “anneal” the actuators, the threads must be heated to 65 degrees Celsius for 90 minutes. This will allow the actuators to set.
 8. After the annealing process, a DC servo motor or a heat gun (hair dryer) may be used to actually test actuation. When heat is applied, the actuator will contract. 
