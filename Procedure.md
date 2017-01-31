@@ -1,3 +1,10 @@
-Welcome to the SCP_actuator_model wiki!
+#Introduction 
 
-![68747470733a2f2f7374617469632e72617069646f6e6c696e652e636f6d2f636174616c6f677565696d616765732f4d6f64756c652f4d303636363436503031574c2e6a7067](https://cloud.githubusercontent.com/assets/23350813/22474732/a13f0162-e791-11e6-8b2b-69ba0a1abcea.jpeg)
+The objective of this research is to study the construction of super-coiled polymer (SCP) actuators and develop an integration technique with printable robotics.
+
+#Materials
+1. Stand Clamp
+https://cloud.githubusercontent.com/assets/23350813/22474732/a13f0162-e791-11e6-8b2b-69ba0a1abcea.jpeg
+
+2. Weight Set
+https://cloud.githubusercontent.com/assets/23350813/22475106/c6dc1706-e792-11e6-9aa2-97b046f759c2.png
