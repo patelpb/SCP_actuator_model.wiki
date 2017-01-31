@@ -7,6 +7,25 @@ The objective of this research is to study the construction of super-coiled poly
 ![68747470733a2f2f7374617469632e72617069646f6e6c696e652e636f6d2f636174616c6f677565696d616765732f4d6f64756c652f4d303636363436503031574c2e6a7067](https://cloud.githubusercontent.com/assets/23350813/22474732/a13f0162-e791-11e6-8b2b-69ba0a1abcea.jpeg)   
 
 2. Weight Set  
-!
-<img width="278" alt="screen shot 2017-01-25 at 5 12 45 pm" src="https://cloud.githubusercontent.com/assets/23350813/22475106/c6dc1706-e792-11e6-9aa2-97b046f759c2.png">
+
+<img width="278" alt="screen shot 2017-01-25 at 5 12 45 pm" src="https://cloud.githubusercontent.com/assets/23350813/22475106/c6dc1706-e792-11e6-9aa2-97b046f759c2.png">   
+
+3. Conductive Sewing Thread 
+
+4. Paper Clips
+
+5. Rod/Pencil to tether weight against rotation 
+
+6. Oven 
+
+#Procedure
+1. Tighten the clamp on the stand clamp around the base of the motor, ensuring that the shaft of the motor is facing the front.
+2. Tie a knot around a paper clip at both ends of the conductive sewing thread. Both ends should look be identical.
+3. Add a hook onto the shaft of the motor using a rubber spacer. Tighten the rubber spacer onto the motor shaft on one end and onto the hook on the end.
+4. Hook one paper clip onto the hook attached to the motor shaft and hook the weight through the other paper clip on the other side of the string
+5. In order to tether the weight against rotation to allow the fiber to twist near/beyond the point of coiling, one must loop a pencil or rod through the paper clip at the bottom of the string to prevent rotation. 
+6. Turn on the motor and allow for the coils to form within the thread. 
+7. In order to “anneal” the actuators, the threads must be heated to 65 degrees Celsius for 90 minutes. This will allow the actuators to set.
+8. After the annealing process, a DC servo motor or a heat gun (hair dryer) may be used to actually test actuation. When heat is applied, the actuator will contract. 
+
 
