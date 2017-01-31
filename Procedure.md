@@ -24,17 +24,17 @@ The objective of this research is to study the construction of super-coiled poly
 3. Add a hook onto the shaft of the motor using a rubber spacer. Tighten the rubber spacer onto the motor shaft on one end and onto the hook on the end.
 <img width="369" alt="screen shot 2017-01-31 at 9 03 01 am" src="https://cloud.githubusercontent.com/assets/23350813/22475583/34bcaea6-e794-11e6-94ff-41244bf0327e.png">  
 
-*4. Hook one paper clip onto the hook attached to the motor shaft and hook the weight through the other paper clip on the other side of the string
-*5. In order to tether the weight against rotation to allow the fiber to twist near/beyond the point of coiling, one must loop a pencil or rod through the paper clip at the bottom of the string to prevent rotation  
+4. Hook one paper clip onto the hook attached to the motor shaft and hook the weight through the other paper clip on the other side of the string
+5. In order to tether the weight against rotation to allow the fiber to twist near/beyond the point of coiling, one must loop a pencil or rod through the paper clip at the bottom of the string to prevent rotation  
 
 <img width="246" alt="screen shot 2017-01-31 at 9 05 55 am" src="https://cloud.githubusercontent.com/assets/23350813/22475669/8d855b5a-e794-11e6-82b8-c8acccb8f5e8.png">   
  
-6. Turn on the motor and allow for the coils to form within the thread. 
+*6. Turn on the motor and allow for the coils to form within the thread. 
 <img width="342" alt="screen shot 2017-01-31 at 9 07 45 am" src="https://cloud.githubusercontent.com/assets/23350813/22475838/25e37c10-e795-11e6-8d56-e082d5b463c3.png">     
 
-7. In order to “anneal” the actuators, the threads must be heated to 65 degrees Celsius for 90 minutes. This will allow the actuators to set.  
+*7. In order to “anneal” the actuators, the threads must be heated to 65 degrees Celsius for 90 minutes. This will allow the actuators to set.  
 
-8. After the annealing process, a DC servo motor or a heat gun (hair dryer) may be used to actually test actuation. When heat is applied, the actuator will contract. 
+*8. After the annealing process, a DC servo motor or a heat gun (hair dryer) may be used to actually test actuation. When heat is applied, the actuator will contract. 
 
 
 First author Carter Haines, a PhD Candidate in Baughman's lab, demonstrates twist insertion. Digital image. N.p., 20 Feb. 2014. Web. <http://io9.gizmodo.com/scientists-just-created-some-of-the-most-powerful-muscl-1526957560>.
