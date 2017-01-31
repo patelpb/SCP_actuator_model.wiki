@@ -34,3 +34,6 @@ The objective of this research is to study the construction of super-coiled poly
 
 7. In order to “anneal” the actuators, the threads must be heated to 65 degrees Celsius for 90 minutes. This will allow the actuators to set.
 8. After the annealing process, a DC servo motor or a heat gun (hair dryer) may be used to actually test actuation. When heat is applied, the actuator will contract. 
+
+
+First author Carter Haines, a PhD Candidate in Baughman's lab, demonstrates twist insertion. Digital image. N.p., 20 Feb. 2014. Web. <http://io9.gizmodo.com/scientists-just-created-some-of-the-most-powerful-muscl-1526957560>.
