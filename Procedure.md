@@ -38,7 +38,8 @@ The first weight that will be used is 300 grams. The load mass may be adjusted i
 <img width="246" alt="screen shot 2017-01-31 at 9 05 55 am" src="https://cloud.githubusercontent.com/assets/23350813/22475669/8d855b5a-e794-11e6-82b8-c8acccb8f5e8.png">   
  
 *
-6. Turn on the motor and allow for the coils to form within the thread. The thread will continue twisting until a certain point at which the wire will begin coiling upon itself. This is the point where the actuator is formed.
+6. Turn on the motor and allow for the coils to form within the thread. The thread will continue twisting until a certain point at which the wire will begin coiling upon itself. This is the point where the actuator is formed.  
+
 <img width="342" alt="screen shot 2017-01-31 at 9 07 45 am" src="https://cloud.githubusercontent.com/assets/23350813/22475838/25e37c10-e795-11e6-8d56-e082d5b463c3.png">     
 
 *
