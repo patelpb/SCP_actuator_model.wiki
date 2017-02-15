@@ -47,6 +47,8 @@ The first weight that will be used is 300 grams. The load mass may be adjusted i
 
 <img width="323" alt="screen shot 2017-02-15 at 3 24 54 pm" src="https://cloud.githubusercontent.com/assets/23350813/22999955/04ae243c-f393-11e6-843d-36cff0cb75bf.png">
 
+Another potential way annealing process is to apply a voltage potential across the thread such that 0.2W/cm length, which would heat the coils to 150 degrees celsius. This heating cycle is undergone 20 times until the actuator converges to the resting length <sup>5</sup> 
+
 *
 8. After the annealing process, a DC servo motor may be used to actually test actuation. When heat is applied, the actuator will contract. 
 
@@ -57,3 +59,5 @@ The first weight that will be used is 300 grams. The load mass may be adjusted i
 <sup>3</sup> First author Carter Haines, a PhD Candidate in Baughman's lab, demonstrates twist insertion. Digital image. N.p., 20 Feb. 2014. Web. <http://io9.gizmodo.com/scientists-just-created-some-of-the-most-powerful-muscl-1526957560>.
 
 <sup>4</sup> Arakawa, Takeshi, Kentaro Takagi, Kenji Tahara, and Kinji Asaka. "Position control of fishing line artificial muscles (coiled polymer actuators) from nylon thread." Electroactive Polymer Actuators and Devices (EAPAD) 2016 (2016): 1-3. Web.
+
+<sup>5</sup> Yip, Michael C., and Gunter Niemeyer. "High-performance robotic muscles from conductive nylon sewing thread." 2015 IEEE International Conference on Robotics and Automation (ICRA) (2015): n. pag. Web.
