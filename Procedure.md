@@ -43,13 +43,15 @@ The first weight that will be used is 300 grams. The load mass may be adjusted i
 <img width="342" alt="screen shot 2017-01-31 at 9 07 45 am" src="https://cloud.githubusercontent.com/assets/23350813/22475838/25e37c10-e795-11e6-8d56-e082d5b463c3.png">  
 
 *
-7. In order to “anneal” the actuators, the threads must be heated to 65 degrees Celsius for 90 minutes. This will allow the actuators to set.  
+7. In order for the actuators to retain their appropriate length and function during use, they must first be "annealed." Annealing describes the process of heating the actuator to 150 degrees celsius and letting it cool to room temperature again. This process may be performed using a heat gun and is performed 10 times while the weight and an additional weight are still hanging from the actuator. This is the heating gun used by the source: Heating gun No.882, HAKKO <sup>4</sup> 
 
 *
-8. After the annealing process, a DC servo motor or a heat gun (hair dryer) may be used to actually test actuation. When heat is applied, the actuator will contract. 
+8. After the annealing process, a DC servo motor may be used to actually test actuation. When heat is applied, the actuator will contract. 
 
 <sup>1</sup> Stand Clamp. Digital image. Amazon. N.p., n.d. Web. <https://www.amazon.com/Laboratory-Grade-Metalware-Set-Support/dp/B00HUUWYIO/ref=sr_1_2?ie=UTF8&qid=1487193714&sr=8-2&keywords=stand clamp>.
 
 <sup>2</sup> Weight Set. Digital image. Amazon. N.p., n.d. Web. <https://www.amazon.com/United-Scientific-WHSBE9-Enamel-Weights/dp/B00ES3ID4K/ref=sr_1_11?ie=UTF8&qid=1487194029&sr=8-11&keywords=scientific weight set>.
 
 <sup>3</sup> First author Carter Haines, a PhD Candidate in Baughman's lab, demonstrates twist insertion. Digital image. N.p., 20 Feb. 2014. Web. <http://io9.gizmodo.com/scientists-just-created-some-of-the-most-powerful-muscl-1526957560>.
+
+<sup>4</sup> Arakawa, Takeshi, Kentaro Takagi, Kenji Tahara, and Kinji Asaka. "Position control of fishing line artificial muscles (coiled polymer actuators) from nylon thread." Electroactive Polymer Actuators and Devices (EAPAD) 2016 (2016): 1-3. Web.
