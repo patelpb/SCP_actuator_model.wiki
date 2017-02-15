@@ -45,6 +45,8 @@ The first weight that will be used is 300 grams. The load mass may be adjusted i
 *
 7. In order for the actuators to retain their appropriate length and function during use, they must first be "annealed." Annealing describes the process of heating the actuator to 150 degrees celsius and letting it cool to room temperature again. This process may be performed using a heat gun and is performed 10 times while the weight and an additional weight are still hanging from the actuator. This is the heating gun used by the source: Heating gun No.882, HAKKO <sup>4</sup> 
 
+<img width="323" alt="screen shot 2017-02-15 at 3 24 54 pm" src="https://cloud.githubusercontent.com/assets/23350813/22999955/04ae243c-f393-11e6-843d-36cff0cb75bf.png">
+
 *
 8. After the annealing process, a DC servo motor may be used to actually test actuation. When heat is applied, the actuator will contract. 
 
