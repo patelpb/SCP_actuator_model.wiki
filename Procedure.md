@@ -52,7 +52,7 @@ Another potential way annealing process is to apply a voltage potential across t
 *
 8. After the annealing process, a DC servo motor may be used to actually test actuation. When heat is applied, the actuator will contract. 
 
-<sup>1</sup> Stand Clamp. Digital image. Amazon. N.p., n.d. Web. <https://www.amazon.com/Laboratory-Grade-Metalware-Set-Support/dp/B00HUUWYIO/ref=sr_1_2?ie=UTF8&qid=1487193714&sr=8-2&keywords=stand clamp>.
+<sup>1</sup> Stand Clamp. Digital image. Amazon. N.p., n.d. Web. https://www.amazon.com/Laboratory-Grade-Metalware-Set-Support/dp/B00HUUWYIO/ref=sr_1_2?ie=UTF8&qid=1487193714&sr=8-2&keywords=stand clamp.
 
 <sup>2</sup> Weight Set. Digital image. Amazon. N.p., n.d. Web. <https://www.amazon.com/United-Scientific-WHSBE9-Enamel-Weights/dp/B00ES3ID4K/ref=sr_1_11?ie=UTF8&qid=1487194029&sr=8-11&keywords=scientific weight set>.
 
