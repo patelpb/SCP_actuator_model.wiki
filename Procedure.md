@@ -24,11 +24,13 @@ The objective of this research is to study the construction of super-coiled poly
 
 # Procedure
 1. Tighten the clamp on the stand clamp around the base of the motor, ensuring that the shaft of the motor is facing the front.
+
 2. Tie a knot around a paper clip at both ends of the conductive sewing thread. Both ends should look be identical.
 The first trial will be run using a 1 meter long string (180 micrometer silver-plated nylon 6,6 multifilament; although the literature has reported the resistivity for a 450 micrometer nylon 6 and 25 micrometer steel wire together to be 20 ohms/cm).
 
 3. Add a hook onto the shaft of the motor using a nylon spacer. Tighten the rubber spacer onto the motor shaft on one end and onto the hook on the other end. <sup>3</sup>
 <img width="369" alt="screen shot 2017-01-31 at 9 03 01 am" src="https://cloud.githubusercontent.com/assets/23350813/22475583/34bcaea6-e794-11e6-94ff-41244bf0327e.png"> 
+Potential sources of failure include the rubber spacer falling off of the motor shaft. This is something that should be considered when performing this experiment. 
 
 4. Hook one paper clip onto the hook attached to the motor shaft and hook the weight through the other paper clip on the other side of the string.
 The first weight that will be used is 300 grams. The load mass may be adjusted in future trials to develop the optimal manufacturing method for the actuator.
@@ -43,14 +45,10 @@ The first weight that will be used is 300 grams. The load mass may be adjusted i
 <img width="342" alt="screen shot 2017-01-31 at 9 07 45 am" src="https://cloud.githubusercontent.com/assets/23350813/22475838/25e37c10-e795-11e6-8d56-e082d5b463c3.png">  
 
 *
-7. In order for the actuators to retain their appropriate length and function during use, they must first be "annealed." Annealing describes the process of heating the actuator to 150 degrees celsius and letting it cool to room temperature again. This process may be performed using a heat gun and is performed 10 times while the weight and an additional weight are still hanging from the actuator. This is the heating gun used by the source: Heating gun No.882, HAKKO <sup>4</sup> 
+7. In order for the actuators to retain their appropriate length and function during use, they must first be "annealed." Annealing describes the process of heating the actuator to 150 degrees celsius and letting it cool to room temperature again. The annealing process is completed by applying a voltage potential across the thread such that 0.2W/cm length, which would heat the coils to 150 degrees celsius. This heating cycle is undergone 20 times until the actuator converges to the resting length <sup>5</sup>. Electrical threads and a power supply will be needed to perform this task.
 
 <img width="323" alt="screen shot 2017-02-15 at 3 24 54 pm" src="https://cloud.githubusercontent.com/assets/23350813/22999955/04ae243c-f393-11e6-843d-36cff0cb75bf.png">
 
-Another potential way annealing process is to apply a voltage potential across the thread such that 0.2W/cm length, which would heat the coils to 150 degrees celsius. This heating cycle is undergone 20 times until the actuator converges to the resting length <sup>5</sup> 
-
-*
-8. After the annealing process, a DC servo motor may be used to actually test actuation. When heat is applied, the actuator will contract. 
 
 <sup>1</sup> Stand Clamp. Digital image. Amazon. N.p., n.d. Web. https://www.amazon.com/Laboratory-Grade-Metalware-Set-Support/dp/B00HUUWYIO/ref=sr_1_2?ie=UTF8&qid=1487193714&sr=8-2&keywords=stand.
 
