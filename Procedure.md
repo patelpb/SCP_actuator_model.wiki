@@ -45,7 +45,7 @@ The first weight that will be used is 300 grams. The load mass may be adjusted i
 <img width="342" alt="screen shot 2017-01-31 at 9 07 45 am" src="https://cloud.githubusercontent.com/assets/23350813/22475838/25e37c10-e795-11e6-8d56-e082d5b463c3.png">  
 
 *
-7. In order for the actuators to retain their appropriate length and function during use, they must first be "annealed." Annealing describes the process of heating the actuator to 150 degrees celsius and letting it cool to room temperature again. The annealing process is completed by applying a voltage potential across the thread such that 0.2W/cm length, which would heat the coils to 150 degrees celsius. This heating cycle is undergone 20 times until the actuator converges to the resting length <sup>5</sup>. Electrical threads and a power supply will be needed to perform this task.
+7. In order for the actuators to retain their appropriate length and function during use, they must first be "annealed." Annealing describes the process of heating the actuator using a DC voltage source. By attaching both ends of the actuator to the source and passing the appropriate voltage {reference table of equations} through the actuator, the thread will heat up and undergo the annealing process.
 
 <img width="323" alt="screen shot 2017-02-15 at 3 24 54 pm" src="https://cloud.githubusercontent.com/assets/23350813/22999955/04ae243c-f393-11e6-843d-36cff0cb75bf.png">
 
